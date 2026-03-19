@@ -1,0 +1,2 @@
+C:\Users\manana\Desktop\Unity\MalaguenoVSNastiqueroVR\MalaguenoVSNastiqueroVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\manana\Desktop\Unity\MalaguenoVSNastiqueroVR\MalaguenoVSNastiqueroVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

@@ -1,0 +1,4 @@
+repository "MalagueñoVSNastiqueroVR/MalagueñoVSNastiqueroVR@20067526410599@cloud"
+  path "/"
+    br "/main"
+    co "/main"

@@ -1,0 +1,1 @@
+C:\Users\manana\Desktop\Unity\MalaguenoVSNastiqueroVR\MalaguenoVSNastiqueroVR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\645276n3\obj\arm64-v8a

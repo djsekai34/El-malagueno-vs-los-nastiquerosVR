@@ -1,0 +1,10 @@
+# ninja log v5
+112	3226	7953511881147781	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	a46816e0cc3cf50e
+156	3288	7953511882027987	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	9f4b2e2c5e1e43f6
+17	3424	7953511883168244	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	57bbfd292cf53fe7
+50	3910	7953511888351433	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	ba4412ad5bf8cf7e
+67	3949	7953511888411453	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	deb9576596b0c68
+30	4206	7953511891362100	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	1e42f88c6a3a93f6
+136	4699	7953511896190131	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	282f1a4895cf3f22
+1	4917	7953511898519851	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	a20096ab72f5b153
+4917	5267	7953511902056638	C:/Users/manana/Desktop/Unity/MalaguenoVSNastiqueroVR/MalaguenoVSNastiqueroVR/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/645276n3/obj/arm64-v8a/libgame.so	2c1ca23385df7ffd
